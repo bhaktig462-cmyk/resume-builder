@@ -1,0 +1,107 @@
+body {
+    background: #f0f4fa;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+.navbar {
+    padding: 15px;
+}
+
+h1 {
+    color: #183b70;
+    font-weight: bold;
+}
+
+h3 {
+    color: #2455a4;
+    margin-bottom: 20px;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+.btn-primary {
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#resume {
+    background: white;
+    padding: 30px;
+    min-height: 450px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#showName {
+    color: #2455a4;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#resume h4 {
+    color: #2455a4;
+    margin-top: 22px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+#resume p {
+    color: #555;
+    line-height: 1.6;
+}
+#resume {
+    background: white;
+    padding: 35px;
+    min-height: 500px;
+    border-radius: 5px;
+    border-top: 8px solid #183b70;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+#showName {
+    font-size: 32px;
+    color: #183b70;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#resume h4 {
+    color: #183b70;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 25px;
+    border-bottom: 2px solid #183b70;
+    padding-bottom: 7px;
+}
+
+#resume p {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.7;
+}@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #resume, #resume * {
+        visibility: visible;
+    }
+
+    #resume {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        box-shadow: none;
+        border: none;
+    }
+}
